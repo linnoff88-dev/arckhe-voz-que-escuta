@@ -57,7 +57,7 @@ async def agente(texto, pasta):
 
 class Vox:
     def __init__(self, args):
-        self.raiz = args.inemavox.expanduser().absolute()
+        self.raiz = args.arckhevox.expanduser().absolute()
         self.python = args.python_vox.expanduser().absolute()
         self.modelo = args.whisper.expanduser().absolute()
         self.fila = args.fila_gpu.expanduser().absolute() if args.fila_gpu else None

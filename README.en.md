@@ -2,7 +2,7 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
 
-[![A Voice That Listens](guia/assets/banner-en.jpg)](https://inematds.github.io/voz-que-escuta/guia/)
+[![A Voice That Listens](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voz-que-escuta/guia/)
 
 ## What it is
 
@@ -10,7 +10,7 @@
 
 You can interrupt a response mid-sentence and make a correction. The prototype listens during playback, stops the previous task, and waits for you to pause before responding. This is half-duplex mode. The speakers take turns, and the microphone stays active. Each turn starts from scratch, and the echo agent simply repeats the transcript.
 
-The Python kit and playbook are here. The learning path is in the [PT/EN/ES guide](https://inematds.github.io/voz-que-escuta/guia/).
+The Python kit and playbook are here. The learning path is in the [PT/EN/ES guide](https://linnoff88-dev.github.io/arckhe-voz-que-escuta/guia/).
 
 ## The process from start to finish
 
@@ -47,15 +47,15 @@ Use headphones. The detector measures audio energy and can mistake sound from it
 
 ## Related projects
 
-- [gptlive12](https://github.com/inematds/gptlive12) examines voice and camera features in the same product.
-- [claude-gemini](https://github.com/inematds/claude-gemini) explores eight ways to combine the two assistants.
-- [inemavox](https://github.com/inematds/inemavox) provides the local transcription and synthesis engines.
-- [robo-conversa](https://github.com/inematds/robo-conversa) brings conversation to a desktop robot with a screen.
-- [teste-voz-sozinho](https://github.com/inematds/teste-voz-sozinho) tests complete conversations and memory using audio files.
+- [gptlive12](https://github.com/linnoff88-dev/gptlive12) examines voice and camera features in the same product.
+- [claude-gemini](https://github.com/linnoff88-dev/claude-gemini) explores eight ways to combine the two assistants.
+- [inemavox](https://github.com/linnoff88-dev/inemavox) provides the local transcription and synthesis engines.
+- [robo-conversa](https://github.com/linnoff88-dev/robo-conversa) brings conversation to a desktop robot with a screen.
+- [teste-voz-sozinho](https://github.com/linnoff88-dev/teste-voz-sozinho) tests complete conversations and memory using audio files.
 
 ## Fish Audio test
 
-INEMA ran this test on December 20, 2026. A TTS call using the free model and the preset Clara voice returned 5.34 s of Portuguese PCM audio. The first block arrived in 1,249.1 ms. The Duplex test played back the same recording over WebSocket and sent a fixed text response. In the interruption test, the first response audio arrived 400.8 ms after we sent that text. We sent the recording again while the response was streaming. The API emitted `reply.interrupted`. These timings have different starting points.
+ARCKHÉ AI ran this test on December 20, 2026. A TTS call using the free model and the preset Clara voice returned 5.34 s of Portuguese PCM audio. The first block arrived in 1,249.1 ms. The Duplex test played back the same recording over WebSocket and sent a fixed text response. In the interruption test, the first response audio arrived 400.8 ms after we sent that text. We sent the recording again while the response was streaming. The API emitted `reply.interrupted`. These timings have different starting points.
 
 - Without a key, run `python3 voz.py bancada`.
 - With authorization to run the test and `FISH_AUDIO_API_KEY` set in the environment, run `python3 fish_test.py tts --saida teste-fish.wav`.

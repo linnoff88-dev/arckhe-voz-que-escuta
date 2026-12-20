@@ -2,7 +2,7 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md)
 
-[![Voz que Escuta](guia/assets/banner.jpg)](https://inematds.github.io/voz-que-escuta/guia/)
+[![Voz que Escuta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voz-que-escuta/guia/)
 
 ## O que é
 
@@ -10,7 +10,7 @@
 
 Você pode interromper a resposta no meio da frase e fazer uma correção. O protótipo escuta durante a reprodução, encerra a tarefa anterior e espera sua pausa para responder. Esse modo é meio-duplex. Os turnos de fala se alternam e o microfone permanece ativo. Cada turno começa do zero e o eco apenas repete a transcrição.
 
-O kit Python e o playbook estão aqui. A trilha de aprendizado está no [guia PT/EN/ES](https://inematds.github.io/voz-que-escuta/guia/).
+O kit Python e o playbook estão aqui. A trilha de aprendizado está no [guia PT/EN/ES](https://linnoff88-dev.github.io/arckhe-voz-que-escuta/guia/).
 
 ## O processo, do início ao fim
 
@@ -47,15 +47,15 @@ Use fones. O detector mede energia e pode confundir o próprio alto-falante ou u
 
 ## Projetos vizinhos
 
-- [gptlive12](https://github.com/inematds/gptlive12) examina voz e câmera no mesmo produto.
-- [claude-gemini](https://github.com/inematds/claude-gemini) explora oito maneiras de combinar os dois assistentes.
-- [inemavox](https://github.com/inematds/inemavox) fornece os motores locais de transcrição e síntese.
-- [robo-conversa](https://github.com/inematds/robo-conversa) leva a conversa a um robô de mesa com tela.
-- [teste-voz-sozinho](https://github.com/inematds/teste-voz-sozinho) verifica diálogos completos e memória com arquivos de áudio.
+- [gptlive12](https://github.com/linnoff88-dev/gptlive12) examina voz e câmera no mesmo produto.
+- [claude-gemini](https://github.com/linnoff88-dev/claude-gemini) explora oito maneiras de combinar os dois assistentes.
+- [inemavox](https://github.com/linnoff88-dev/inemavox) fornece os motores locais de transcrição e síntese.
+- [robo-conversa](https://github.com/linnoff88-dev/robo-conversa) leva a conversa a um robô de mesa com tela.
+- [teste-voz-sozinho](https://github.com/linnoff88-dev/teste-voz-sozinho) verifica diálogos completos e memória com arquivos de áudio.
 
 ## Ensaio Fish Audio
 
-Testado pelo INEMA em 20/12/2026. Uma chamada TTS com o modelo gratuito e a voz pronta Clara retornou 5,34 s de PCM em português. O primeiro bloco chegou em 1.249,1 ms. O ensaio Duplex reproduziu o mesmo áudio gravado via WebSocket e enviou uma resposta de texto fixa. No ensaio com interrupção, o primeiro áudio da resposta chegou em 400,8 ms após o envio desse texto. Enviamos de novo a gravação enquanto a resposta era transmitida. A API emitiu `reply.interrupted`. Esses relógios têm pontos de partida distintos.
+Testado pelo ARCKHÉ AI em 20/12/2026. Uma chamada TTS com o modelo gratuito e a voz pronta Clara retornou 5,34 s de PCM em português. O primeiro bloco chegou em 1.249,1 ms. O ensaio Duplex reproduziu o mesmo áudio gravado via WebSocket e enviou uma resposta de texto fixa. No ensaio com interrupção, o primeiro áudio da resposta chegou em 400,8 ms após o envio desse texto. Enviamos de novo a gravação enquanto a resposta era transmitida. A API emitiu `reply.interrupted`. Esses relógios têm pontos de partida distintos.
 
 - Sem chave, rode `python3 voz.py bancada`.
 - Com autorização de teste e `FISH_AUDIO_API_KEY` no ambiente, rode `python3 fish_test.py tts --saida teste-fish.wav`.

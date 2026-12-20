@@ -195,7 +195,7 @@ Cortar a voz por energia   | Local meio-duplex | Linux, fones, ALSA e inemavox p
 
 Google AI oferece benefícios e limites conforme o plano. Confira o Live na sua conta
 e os benefícios do aplicativo antes de assinar. O kit não usa o plano como API.
-Gemini Live e OpenAI Realtime: não testados pelo INEMA. Fish TTS e Duplex: ensaio com áudio gravado em 20/12/2026 (fish_test.py).
+Gemini Live e OpenAI Realtime: não testados pelo ARCKHÉ AI. Fish TTS e Duplex: ensaio com áudio gravado em 20/12/2026 (fish_test.py).
 Local: bancada com Whisper e Chatterbox executada em 20/12/2026. Acústica não medida.
 Links oficiais para conferir condições e disponibilidade:
 https://docs.fish.audio/features/fish-realtime
