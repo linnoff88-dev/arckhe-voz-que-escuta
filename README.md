@@ -47,11 +47,11 @@ Use fones. O detector mede energia e pode confundir o próprio alto-falante ou u
 
 ## Projetos vizinhos
 
-- [gptlive12](https://github.com/linnoff88-dev/gptlive12) examina voz e câmera no mesmo produto.
-- [claude-gemini](https://github.com/linnoff88-dev/claude-gemini) explora oito maneiras de combinar os dois assistentes.
-- [inemavox](https://github.com/linnoff88-dev/inemavox) fornece os motores locais de transcrição e síntese.
-- [robo-conversa](https://github.com/linnoff88-dev/robo-conversa) leva a conversa a um robô de mesa com tela.
-- [teste-voz-sozinho](https://github.com/linnoff88-dev/teste-voz-sozinho) verifica diálogos completos e memória com arquivos de áudio.
+- [gptlive12](https://github.com/linnoff88-dev/arckhe-gptlive12) examina voz e câmera no mesmo produto.
+- [claude-gemini](https://github.com/linnoff88-dev/arckhe-claude-gemini) explora oito maneiras de combinar os dois assistentes.
+- [inemavox](https://github.com/inematds/inemavox) fornece os motores locais de transcrição e síntese.
+- [robo-conversa](https://github.com/linnoff88-dev/arckhe-robo-conversa) leva a conversa a um robô de mesa com tela.
+- [teste-voz-sozinho](https://github.com/linnoff88-dev/arckhe-teste-voz-sozinho) verifica diálogos completos e memória com arquivos de áudio.
 
 ## Ensaio Fish Audio
 
